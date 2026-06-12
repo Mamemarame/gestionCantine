@@ -37,7 +37,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
 
   @override
   Widget build(BuildContext context) {
-
+    // Calcul du total des loyers de toutes les places
     int totalLoyers = places.fold(0, (total, p) => total + p.loyerMensuel);
 
     return Scaffold(
