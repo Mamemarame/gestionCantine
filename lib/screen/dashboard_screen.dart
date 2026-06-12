@@ -33,7 +33,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
     ),
   ];
 
-  bool _afficherSeulementImpayes = false; // ← virgule remplacée par point-virgule
+  bool _afficherSeulementImpayes = false; 
 
   @override
   Widget build(BuildContext context) {

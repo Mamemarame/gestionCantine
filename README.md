@@ -1,17 +1,24 @@
-# gestioncantine
+# SmartMarché — Gestion des places du marché
 
-A new Flutter project.
+Application Flutter de gestion des places d'un marché (ODD 11).
 
-## Getting Started
+**Auteur :** Mame Marame Ndiour  
+**École :** ESMT Dakar  
+**Source des données :** Marché Sandaga, Dakar — collecte du 09 juin 2026
 
-This project is a starting point for a Flutter application.
+## Données collectées
 
-A few resources to get you started if this is your first Flutter project:
+| Numéro | Commerçant | Activité | Loyer |
+|--------|-----------|----------|-------|
+| A12 | Mamadou Diallo | Légumes | 15 000 FCFA |
+| B5 | Fatou Seck | Vêtements | 20 000 FCFA |
+| C3 | Ibou Ndiaye | Chaussures | 18 000 FCFA |
+| D7 | Aminata Faye | Poisson | 17 000 FCFA |
+| E2 | Ousmane Sarr | Viande | 22 000 FCFA |
+| F9 | Rokhaya Diop | Autre | 12 000 FCFA |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Fonctionnalités
+- CRUD complet des places de marché
+- Filtre des loyers impayés
+- Navigation entre 5 écrans
+- Thème personnalisé vert/or
